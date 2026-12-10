@@ -1,7 +1,0 @@
-*
-!package.json
-!product/
-product/*
-!product/server.cjs
-!product/public/
-!product/public/**

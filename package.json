@@ -1,1 +1,0 @@
-{"name":"jianghu-youji","version":"0.2.0","private":true,"scripts":{"test":"node --test","start":"node product/server.cjs","start:legacy":"node server.cjs"},"engines":{"node":">=24"}}

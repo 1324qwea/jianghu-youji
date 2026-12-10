@@ -1,0 +1,6 @@
+# 本地运行数据，不提交
+product/data/
+.env
+*.log
+
+release/

@@ -1,0 +1,2 @@
+const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
+http.createServer((req,res)=>{const names={'/':'index.html','/index.html':'index.html','/style.css':'style.css','/app.js':'app.js','/core.js':'core.js'};const f=names[req.url.split('?')[0]];if(!f){res.writeHead(404);return res.end('Not found')}res.setHeader('Content-Type',f.endsWith('.css')?'text/css':f.endsWith('.js')?'text/javascript':'text/html; charset=utf-8');fs.createReadStream(path.join(__dirname,'app',f)).pipe(res)}).listen(4173,'127.0.0.1',()=>console.log('http://127.0.0.1:4173'));
